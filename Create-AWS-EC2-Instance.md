@@ -99,15 +99,21 @@ Amazon Elastic Compute Cloud (Amazon EC2) provides scalable computing capacity i
 
 Amazon Elastic Block Store (Amazon EBS) provides persistent block storage volumes for use with Amazon EC2 instances in the AWS Cloud. Each Amazon EBS volume is automatically replicated within its Availability Zone to protect you from component failure, offering high availability and durability.
 
-* [Create volume for ec2 instance](https://github.com/N-CP/AWS-PPTs/wiki/Create-Volume-for-EC2-Instance)
+* [AWS volume for ec2 instance](https://github.com/N-CP/AWS-PPTs/wiki/Create-Volume-for-EC2-Instance)
 
 **Step3**- Create Snapshots
 
 When a snapshot is created from a volume with an AWS Marketplace product code, the product code is propagated to the snapshot. You can take a snapshot of an attached volume that is in use. However, snapshots only capture data that has been written to your Amazon EBS volume at the time the snapshot command is issued.
 
-* [Create AWS Snapshot](https://github.com/N-CP/AWS-PPTs/wiki/Create-AWS-Snapshot)
+* [AWS Snapshot](https://github.com/N-CP/AWS-PPTs/wiki/Create-AWS-Snapshot)
 
 
 **Step4 **– Create Security group
 
 [security Group](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Security-Group)
+
+**Step5** – Create Load Balancer
+
+Elastic Load Balancing distributes incoming application traffic across multiple EC2 instances, in multiple Availability Zones. This increases the fault tolerance of your applications. The load balancer serves as a single point of contact for clients, which increases the availability of your application. You can add and remove instances from your load balancer as your needs change, without disrupting the overall flow of requests to your application.  
+
+[AWS Load Balancer](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Load-Balancer)
