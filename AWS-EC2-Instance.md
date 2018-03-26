@@ -116,4 +116,4 @@ When a snapshot is created from a volume with an AWS Marketplace product code, t
 
 Elastic Load Balancing distributes incoming application traffic across multiple EC2 instances, in multiple Availability Zones. This increases the fault tolerance of your applications. The load balancer serves as a single point of contact for clients, which increases the availability of your application. You can add and remove instances from your load balancer as your needs change, without disrupting the overall flow of requests to your application.  
 
-[AWS Load Balancer](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Load-Balancer)
+* [AWS Load Balancer](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Load-Balancer)
