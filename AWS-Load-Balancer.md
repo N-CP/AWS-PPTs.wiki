@@ -1,4 +1,4 @@
-### **Create AWS Load Balancer **
+### **Create AWS Load Balancer**
 
 * Click on Load Balancer on EC2 console.
 
