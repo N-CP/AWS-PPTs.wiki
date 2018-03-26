@@ -106,3 +106,8 @@ Amazon Elastic Block Store (Amazon EBS) provides persistent block storage volume
 When a snapshot is created from a volume with an AWS Marketplace product code, the product code is propagated to the snapshot. You can take a snapshot of an attached volume that is in use. However, snapshots only capture data that has been written to your Amazon EBS volume at the time the snapshot command is issued.
 
 * [Create AWS Snapshot](https://github.com/N-CP/AWS-PPTs/wiki/Create-AWS-Snapshot)
+
+
+**Step4 **– Create Security group
+
+[security Group](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Security-Group)
