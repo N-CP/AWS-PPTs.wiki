@@ -99,7 +99,7 @@ Amazon Elastic Compute Cloud (Amazon EC2) provides scalable computing capacity i
 
 Amazon Elastic Block Store (Amazon EBS) provides persistent block storage volumes for use with Amazon EC2 instances in the AWS Cloud. Each Amazon EBS volume is automatically replicated within its Availability Zone to protect you from component failure, offering high availability and durability.
 
-* [AWS volume for ec2 instance](https://github.com/N-CP/AWS-PPTs/wiki/Create-Volume-for-EC2-Instance)
+* [AWS volume for ec2 instance](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Volume)
 
 **Step3**- Create Snapshots
 
@@ -108,9 +108,9 @@ When a snapshot is created from a volume with an AWS Marketplace product code, t
 * [AWS Snapshot](https://github.com/N-CP/AWS-PPTs/wiki/Create-AWS-Snapshot)
 
 
-**Step4 **– Create Security group
+**Step4**– Create Security group
 
-[security Group](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Security-Group)
+* [Security Group](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Security-Group)
 
 **Step5** – Create Load Balancer
 
