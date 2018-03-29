@@ -4,7 +4,7 @@ Amazon Web Services (AWS) is Amazon’s cloud web hosting platform that offers f
 
 ## **Course Curriculum**
 
-    * Duration : 6 Days
+    * Duration : 5 Days
     * Prerequisites : Basic Understanding of Cloud computing, Basic knowledge of Linux
     * Level : Biginner
 
@@ -13,24 +13,20 @@ Amazon Web Services (AWS) is Amazon’s cloud web hosting platform that offers f
 |Day 1|Introduction to Cloud Computing|Introduction|1 Hr|
 |     |                               |Service Models|   |
 |     |                               |Cloud types |    |
-|Day 2|Introduction to AWS|AWS - 10,000 Feet Overview|  |
+|     |                               |AWS Overview|  |
 |     |                   |The History Of AWS So Far| |
-|     |                   |AWS - 10,000 Foot Overview Part 1|   |
-|     |                   |AWS - 10,000 Foot Overview Part 2|   |
-|     |                   |AWS - 10,000 Foot Overview Part 3|   |
-|     |                   |AWS - 10,000 Foot Overview Part 4|   |
-|Day 3|Identity Access Management (IAM)|Introduction|1 Hr |
+|Day 2|Identity Access Management (IAM)|Introduction|1 Hr |
 |     |                                |IAM (Lab)    |    |
 |     |                               |Create A Billing Alarm (Lab)|   |
 |     |                               |IAM Summary|    |
-|Day 4|AWS Storage  | S3 Introduction|1 Hrs   |
+|Day 3|AWS Storage  | S3 Introduction|1 Hrs   |
 |     |              |Create an S3 Bucket (Lab)|   |
 |     |              |Version Control (Lab)|   |
 |     |              |Cross Region Replication|   |
 |     |              |Lifecycle Management & Glacier (Lab)|  |
 |     |              |S3 Transfer Acceleration|   |
 |     |              |S3 Summary      |   |
-|Day 5|EC2 - The Backbone of AWS |EC2 Introduction|2 Hrs|
+|Day 4|EC2 - The Backbone of AWS |EC2 Introduction|2 Hrs|
 |     |            |Lets get our hands dirty! Launch an EC2 Instance |   |
 |     |            |How to use Putty (Windows Users Only)|    |
 |     |            |Security Groups Basics|      |
@@ -43,7 +39,7 @@ Amazon Web Services (AWS) is Amazon’s cloud web hosting platform that offers f
 |     |            |Using IAM roles with EC2|  |
 |     |            |EC2 Instance Meta-data|  |
 |     |            |EC2 Summary           |    |
-|Day 6|  VPC       |Introduction & Overview|2 Hrs|
+|Day 5|VPC         |Introduction & Overview|2 Hrs|
 |     |            |Build your own custom VPC|    |
 |     |            |Network Address Translation (NAT)|   |
 |     |            |Network Access Control Lists vs Security Groups|   |
