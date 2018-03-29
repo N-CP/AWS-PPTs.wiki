@@ -25,7 +25,14 @@ Amazon Web Services (AWS) is Amazon’s cloud web hosting platform that offers f
 |     |              |Lifecycle Management & Glacier (Lab)|  |
 |     |              |S3 Transfer Acceleration|   |
 |     |              |S3 Summary      |   |
-|Day 4|EC2 - The Backbone of AWS |EC2 Introduction|2 Hrs|
+|Day 4|VPC         |Introduction & Overview|2 Hrs|
+|     |            |Build your own custom VPC|    |
+|     |            |Network Address Translation (NAT)|   |
+|     |            |Network Access Control Lists vs Security Groups|   |
+|     |            |ELB's & VPCs|    |
+|     |            |VPC Flow Logs|   |
+|     |            |Summary|    |
+|Day 5|EC2 - The Backbone of AWS |EC2 Introduction|2 Hrs|
 |     |            |Launch an EC2 Instance |   |
 |     |            |How to use Putty (Windows Users Only)|    |
 |     |            |Security Groups Basics|      |
@@ -38,11 +45,4 @@ Amazon Web Services (AWS) is Amazon’s cloud web hosting platform that offers f
 |     |            |Using IAM roles with EC2|  |
 |     |            |EC2 Instance Meta-data|  |
 |     |            |EC2 Summary           |    |
-|Day 5|VPC         |Introduction & Overview|2 Hrs|
-|     |            |Build your own custom VPC|    |
-|     |            |Network Address Translation (NAT)|   |
-|     |            |Network Access Control Lists vs Security Groups|   |
-|     |            |ELB's & VPCs|    |
-|     |            |VPC Flow Logs|   |
-|     |            |Summary|    |
 
