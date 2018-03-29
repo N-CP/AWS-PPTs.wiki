@@ -26,7 +26,7 @@ Amazon Web Services (AWS) is Amazon’s cloud web hosting platform that offers f
 |     |              |S3 Transfer Acceleration|   |
 |     |              |S3 Summary      |   |
 |Day 4|EC2 - The Backbone of AWS |EC2 Introduction|2 Hrs|
-|     |            |Lets get our hands dirty! Launch an EC2 Instance |   |
+|     |            |Launch an EC2 Instance |   |
 |     |            |How to use Putty (Windows Users Only)|    |
 |     |            |Security Groups Basics|      |
 |     |            |Upgrading EBS Volume Types 
