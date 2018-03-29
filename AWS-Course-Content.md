@@ -4,9 +4,9 @@ This course is designed as a leap towards more Basics & advanced topics.Amazon W
 
 ## **Learn**
 
-  * Basics of cloud computing
-  * In details AWS services
-  * Hands on experience of different AWS services
+    * Basics of cloud computing
+    * In details AWS services
+    * Hands on experience of different AWS services
 
 ## **Course Level**
  
