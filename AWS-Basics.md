@@ -11,10 +11,9 @@ Amazon Web Services (AWS) is Amazon’s cloud web hosting platform that offers f
 |Day  |Agenda |Topic    |Duration|
 |-----|------ |---------|-------|
 |Day 1|Introduction to Cloud Computing|Introduction|1 Hr|
-|     |                               |Service Models|   |
+|     |                               |Service Models- IaaS,Paas,Saas|   |
 |     |                               |Cloud types |    |
-|     |                               |AWS Overview|  |
-|     |                   |The History Of AWS So Far| |
+|     |                               |AWS Services Overview|  |
 |Day 2|Identity Access Management (IAM)|Introduction|1 Hr |
 |     |                                |IAM (Lab)    |    |
 |     |                               |Create A Billing Alarm (Lab)|   |
