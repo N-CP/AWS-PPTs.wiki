@@ -4,7 +4,7 @@ Amazon Web Services (AWS) is Amazon’s cloud web hosting platform that offers f
 
 ## **Course Curriculum**
 
-    * Duration : 5 Days
+    * Duration : 6 Days
     * Prerequisites : Basic Understanding of Cloud computing, Basic knowledge of Linux
     * Level : Biginner
 
