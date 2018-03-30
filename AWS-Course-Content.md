@@ -10,7 +10,9 @@ This course is designed as a leap towards more Basics & advanced topics.Amazon W
 
 ## **Course Level**
  
-* [AWS Basic Course](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Basics)  <<-- **_Start your Cloud Computing journey here_**
+* [AWS Basic level Course](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Basics)  <<-- **_Start your Cloud Computing journey here_**
 
-* [AWS Advance Course](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Advance)  <<--**_Jump to Advance Topics Here_**
+* [AWS Advance level Course](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Advance)  <<--**_Jump to advance topics here_**
+
+* [Aws Expert level Course](https://github.com/N-CP/AWS-PPTs/wiki/AWS-Expert)   <<-- **_Become expert of AWS_**
 
