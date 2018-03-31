@@ -16,8 +16,7 @@ This course is designed as a leap towards more advanced topics.Amazon Web Servic
 |     |                      |Create A Static Website Using S3|  |
 |     |                      |Storage Gateway|      |     |
 |     |                      |Snowball|     |
-|Day 2|EC2 - The Backbone of AWS|S3 CLI & Regions|120 minutes|
-|     |                        |Autoscaling 101|
+|Day 2|EC2 - The Backbone of AWS|Autoscaling|120 minutes|
 |     |                        |EFS - Concepts & Lab|  |
 |Day 3|Route53| DNS 101|120 minutes|
 |     |       |Register Your Domain Name|   |
